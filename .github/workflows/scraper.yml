@@ -71,7 +71,7 @@ jobs:
           name: myjobmag-sa-output-${{ github.run_number }}
           path: |
             jobs.csv
-            jobsbotswana_processed.xlsx
+            jobsbotswana_jobs.xlsx
             jobsbotswana_processed.csv
           if-no-files-found: warn
 
